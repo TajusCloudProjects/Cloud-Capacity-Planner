@@ -1,19 +1,35 @@
-# Cloud Capacity Planner
+# Cloud Hosting Planner
 
-## Description
-A Python program that calculates how many servers are needed to support a number of users.
+## Project Aim
+To simulate how a company could plan website hosting in the cloud
 
-## Features
-- Takes the number of users
-- Takes the capacity per server
-- Calculates servers needed
-- Displays spare capacity
+## Project Features
+-Estimates the number of servers required
+-Calculates spare capacity
+-Includes a 20% extra capacity target
+-Includes a cloud architecture diagram
+-Includes documented test results
 
-## Skills Used
-- Python
-- Variables
-- User input
-- Calculations
+## Files
+-cloud_planner.py - Python Calculator
+-architecture.md - Proposed hosting diagram
+-test-results.md - Test results
 
-## What I Learned
-I learned how server capacity can be estimated using a simple Python program.
+## How to run
+1. Install Python 3.
+2. Download cloud_planner.py
+3. Open Command Prompt in the folder containing the file.
+4. Run 'py cloud_planner.py'
+5. Enter the number of users and capacity per server.
+
+## Skills Learned
+1. Python
+2. GitHub
+3. Cloud Capacity planning
+4. Testing
+5. Technical documentation
+
+## Project Status
+Completed as a beginner simulation
+
+No live cloud servers are used.
